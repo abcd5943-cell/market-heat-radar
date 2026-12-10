@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "weights": [
     25,
     15,
@@ -23,15 +23,15 @@
   ],
   "status": "累積前瞻樣本",
   "last_review": null,
-  "snapshots": 11,
+  "snapshots": 12,
   "mature": 0,
   "independent": 0,
   "minimum_independent": 36,
   "fixed_correlation": null,
   "dynamic_correlation": null,
-  "latest_date": "2026-12-09",
-  "fixed_heat": 36.47847682119,
-  "dynamic_heat": 36.47847682119,
+  "latest_date": "2026-12-10",
+  "fixed_heat": 27.498344370865,
+  "dynamic_heat": 27.498344370865,
   "adjustments": [],
   "note": "前瞻快照；20 個美股對齊資料列報酬代理，非精確台股交易日。相關係數非勝率；未扣成本。"
 }

@@ -29,9 +29,9 @@
   "minimum_independent": 36,
   "fixed_correlation": null,
   "dynamic_correlation": null,
-  "latest_date": "2026-12-18",
-  "fixed_heat": 34.98509933775,
-  "dynamic_heat": 34.98509933775,
+  "latest_date": "2026-12-21",
+  "fixed_heat": 42.160596026505,
+  "dynamic_heat": 42.160596026505,
   "adjustments": [],
   "note": "前瞻快照；20 個美股對齊資料列報酬代理，非精確台股交易日。相關係數非勝率；未扣成本。"
 }
